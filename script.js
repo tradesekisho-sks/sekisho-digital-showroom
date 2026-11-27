@@ -796,7 +796,7 @@ function description(p) {
 }
 
 function productImages(p) {
-  return [p.image, p.image_2, p.image_3].filter((value, index, array) => value && array.indexOf(value) === index);
+  return [p.image, p.image_2, p.image_3, p.image_4, p.image_5].filter((value, index, array) => value && array.indexOf(value) === index);
 }
 
 function productCard(p) {
