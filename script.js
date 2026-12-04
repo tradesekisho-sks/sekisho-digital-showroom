@@ -65,6 +65,44 @@ image: "assets/images/showroom-craft.jpg",
 ];
 
 const valueTranslations = {
+  badge: {
+    "recommended": {
+      ja: "おすすめ",
+      en: "Recommended",
+      vi: "Đề xuất"
+    },
+    "new": {
+      ja: "新商品",
+      en: "New",
+      vi: "Sản phẩm mới"
+    },
+    "popular": {
+      ja: "人気商品",
+      en: "Popular",
+      vi: "Sản phẩm phổ biến"
+    },
+    "limited": {
+      ja: "数量限定",
+      en: "Limited Quantity",
+      vi: "Số lượng giới hạn"
+    },
+    "seasonal": {
+      ja: "季節限定",
+      en: "Seasonal",
+      vi: "Theo mùa"
+    },
+    "organic": {
+      ja: "オーガニック",
+      en: "Organic",
+      vi: "Hữu cơ"
+    },
+    "おすすめ": {
+      ja: "おすすめ",
+      en: "Recommended",
+      vi: "Đề xuất"
+    }
+  },
+
   category: {
     "Tea": {
       ja: "茶",
@@ -819,7 +857,7 @@ function productCard(p) {
   return `
     <article class="product-card" onclick="openProduct('${p.id}')" tabindex="0" onkeydown="if(event.key==='Enter') openProduct('${p.id}')">
       <div class="product-image">
-        ${p.badge ? `<span class="badge">${p.badge}</span>` : ""}
+        ${p.badge ? `<span class="badge">${translatedValue("badge", p.badge)}</span>` : ""}
         <img src="${image}" alt="${productName(p)}" loading="lazy" onerror="this.src='assets/images/placeholder-product.svg'">
       </div>
       <div class="product-body">
