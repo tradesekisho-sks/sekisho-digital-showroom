@@ -267,7 +267,7 @@ const translations = {
     hero_text: "食品、伝統工芸品、ライフスタイル商品、設備・ソリューションなど、幅広い日本の商品をご紹介しています。",
     explore_showrooms: "ショールームを見る", request_quotation: "見積依頼",
     showroom_eyebrow: "Select Product Area", showroom_title: "Showrooms",
-    all_products: "All Products", download_pdf: "PDFカタログ", recommended_products: "Recommended Products",
+    all_products: "商品一覧", download_pdf: "PDFカタログ", recommended_products: "おすすめ商品",
     company_eyebrow: "Company Profile",
     company_text: "関彰商事株式会社 法人営業本部 広域営業部 海外事業統括 貿易課は、セキショウグループの貿易事業を担う部門です。\n\n食品、工芸品、ライフスタイル商品、設備ソリューションなど、日本の優れた商品を海外市場へご紹介しています。",
     group_site: "セキショウグループ公式サイトを見る",
