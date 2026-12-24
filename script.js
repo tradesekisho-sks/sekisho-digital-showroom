@@ -10,7 +10,7 @@ const showrooms = [
   key: "Food & Beverage",
   className: "food",
   icon: "食",
-  image: "assets/images/showroom-food.jpg",
+  image: "assets/images/showroom-food.jpg?v=2",
   title: { ja: "食品・飲料", en: "Food & Beverage", vi: "Thực phẩm & Đồ uống" },
     text: {
       ja: "日本の食品・飲料・調味料・冷凍食品・スイーツなどを紹介します。",
