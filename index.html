@@ -34,7 +34,21 @@
 
         <div class="catalog-search" role="search">
           <select id="showroomFilter" aria-label="Showroom"><option value="all">全ショールーム</option></select>
-          <input id="productSearch" type="search" placeholder="商品名で検索..." />
+          <div class="search-input-wrap">
+  <input
+    id="productSearch"
+    type="search"
+    placeholder="商品名で検索..."
+    autocomplete="off"
+    aria-controls="searchSuggestions"
+    aria-expanded="false"
+  />
+  <div
+    id="searchSuggestions"
+    class="search-suggestions"
+    hidden
+  ></div>
+</div>
           <button id="searchButton" type="button"><span data-i18n="search_button">検索</span><span class="search-icon" aria-hidden="true"></span></button>
         </div>
         <div class="search-subrow">
