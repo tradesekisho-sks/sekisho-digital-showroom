@@ -264,9 +264,9 @@ const translations = {
 
     hero_title: "日本の商品を、世界へ。",
 　　company_title: "関彰商事株式会社<br>海外事業統括 貿易課",
-    hero_text: "食品、伝統工芸品、ライフスタイル商品、設備・ソリューションなど、幅広い日本の商品をご紹介しています。",
+    hero_text: "日本各地の食品、工芸品、ライフスタイル商品、設備をご紹介。",
     explore_showrooms: "ショールームを見る", request_quotation: "見積依頼",
-    showroom_eyebrow: "Select Product Area", showroom_title: "Showrooms",
+    showroom_title: "ショールーム",
     all_products: "商品一覧", download_pdf: "PDFカタログ", recommended_products: "おすすめ商品",
     company_eyebrow: "Company Profile",
     company_text: "関彰商事株式会社 法人営業本部 広域営業部 海外事業統括 貿易課は、セキショウグループの貿易事業を担う部門です。\n\n食品、工芸品、ライフスタイル商品、設備ソリューションなど、日本の優れた商品を海外市場へご紹介しています。",
@@ -311,9 +311,9 @@ detail_pdf: "PDFカタログ",
 
     hero_title: "Bringing Japanese Products to the World",
 　　company_title: "Sekisho Corporation<br>Foreign Trade Section",
-    hero_text: "Explore our digital catalogue of Japanese food, traditional crafts, lifestyle goods, equipment and business solutions.",
+    hero_text: "Food, crafts, lifestyle goods and equipment from Japan.",
     explore_showrooms: "Explore Showrooms", request_quotation: "Request Quotation",
-    showroom_eyebrow: "Select Product Area", showroom_title: "Showrooms",
+    showroom_title: "Showrooms",
     all_products: "All Products", download_pdf: "Download PDF Catalog", recommended_products: "Recommended Products",
     company_eyebrow: "Company Profile",
     company_text: "The Foreign Trade Section, International Operations, Cross-Regional Sales Department, Corporate Sales Division of Sekisho Corporation is responsible for the Sekisho Group's international trading business.\n\nWe introduce high-quality Japanese products to overseas markets, including food, traditional crafts, lifestyle goods, equipment and business solutions.",
@@ -360,7 +360,7 @@ hero_title: "Mang sản phẩm Nhật Bản đến với thế giới",
 company_title: "Sekisho Corporation<br>Phòng Thương mại Quốc tế",
     hero_text: "Khám phá catalogue điện tử gồm thực phẩm, hàng thủ công truyền thống, sản phẩm lifestyle, thiết bị và giải pháp kinh doanh từ Nhật Bản.",
     explore_showrooms: "Xem showroom", request_quotation: "Yêu cầu báo giá",
-    showroom_eyebrow: "Chọn nhóm sản phẩm", showroom_title: "Showrooms",
+    showroom_title: "Showroom",
     all_products: "Tất cả sản phẩm", download_pdf: "Tải PDF catalog", recommended_products: "Sản phẩm nổi bật",
     company_eyebrow: "Thông tin công ty",
     company_text: "Phòng Thương mại Quốc tế của Công ty Sekisho Corporation chịu trách nhiệm triển khai hoạt động thương mại quốc tế của Tập đoàn Sekisho.\n\nChúng tôi giới thiệu tới thị trường quốc tế các sản phẩm chất lượng cao của Nhật Bản, bao gồm thực phẩm, hàng thủ công truyền thống, sản phẩm lifestyle, thiết bị và các giải pháp kinh doanh.",
@@ -553,7 +553,6 @@ function buildShowroomCards() {
 	</div>
       <div class="showroom-body">
         <h3>${s.title[currentLang]}</h3>
-        <p>${s.text[currentLang]}</p>
       </div>
     </article>
   `).join("");
