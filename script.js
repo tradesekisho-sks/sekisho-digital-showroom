@@ -855,9 +855,18 @@ function showSearchSuggestions() {
     item.className = "search-suggestion-item";
 
     const img = document.createElement("img");
-    img.src = productImages(p)[0] ||
-      "assets/images/placeholder-product.svg";
-    img.alt = "";
+img.src = productImages(p)[0] ||
+  "assets/images/placeholder-product.svg";
+img.alt = "";
+
+img.width = 48;
+img.height = 48;
+img.style.width = "48px";
+img.style.height = "48px";
+img.style.maxWidth = "48px";
+img.style.maxHeight = "48px";
+img.style.objectFit = "contain";
+img.style.flexShrink = "0";
 
     img.addEventListener("error", () => {
       img.src = "assets/images/placeholder-product.svg";
