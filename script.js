@@ -300,6 +300,7 @@ detail_moq: "最小発注数量（MOQ）",
 detail_price: "価格",
 detail_usage_scene: "使用シーン",
 detail_allergy_notes: "アレルギー・注意事項",
+detail_notes: "備考",
 detail_pdf: "PDFカタログ",
   },
   en: {
@@ -347,6 +348,7 @@ detail_moq: "Minimum Order Quantity (MOQ)",
 detail_price: "Price",
 detail_usage_scene: "Usage Scene",
 detail_allergy_notes: "Allergy / Notes",
+detail_notes: "Notes",
 detail_pdf: "PDF Catalog",
   },
   vi: {
@@ -394,6 +396,7 @@ detail_moq: "Số lượng đặt hàng tối thiểu (MOQ)",
 detail_price: "Giá",
 detail_usage_scene: "Mục đích sử dụng",
 detail_allergy_notes: "Dị ứng / Lưu ý",
+detail_notes: "Ghi chú",
 detail_pdf: "Catalog PDF",
   }
 };
@@ -1041,12 +1044,14 @@ function openProduct(id) {
   if (!p) return;
   const images = productImages(p);
   if (!images.length) images.push("assets/images/placeholder-product.svg");
-  const specs = [
+  
+const specs = [
     [translations[currentLang].detail_product_id, p.id],
     [translations[currentLang].detail_ingredients, p[`ingredients_${currentLang}`]],
     [translations[currentLang].detail_material, p.material],
     [translations[currentLang].detail_allergy_notes, p.allergy_or_notes],
     [translations[currentLang].detail_net_weight_size, p.net_weight_or_size],
+    [translations[currentLang].detail_notes, p.Notes],
     [translations[currentLang].detail_units_per_case, p.units_per_case],
     [translations[currentLang].detail_case_size, p.case_size],
     [translations[currentLang].detail_case_net_weight, p.case_net_weight],
@@ -1058,6 +1063,7 @@ function openProduct(id) {
     [translations[currentLang].detail_moq, p.moq],
     [translations[currentLang].detail_price, p.price]
   ].filter(row => row[1]);
+
 
   document.getElementById("modalContent").innerHTML = `
     <div class="modal-grid">
